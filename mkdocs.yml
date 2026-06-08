@@ -1,0 +1,24 @@
+site_name: Документация API "SmartDelivery"
+site_description: Техническая документация для разработчиков
+site_author: Команда РПО-2026
+
+# Отключаем внешние шрифты Google для 100% офлайн-работы в РФ
+theme:
+  name: material
+  font: false
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - content.code.copy
+
+# Подключаем плагин для диаграмм
+plugins:
+  - search
+  - mermaid2
+
+# Структура меню (навигация)
+nav:
+  - Главная: index.md
+  - Быстрый старт: quickstart.md
+  - Архитектура: architecture.md
+  - API Reference: api.md
